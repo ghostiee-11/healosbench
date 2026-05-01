@@ -1,0 +1,203 @@
+{
+  "run": {
+    "id": "xn3A5C01oDPW8YhM7dC1l",
+    "strategy": "zero_shot",
+    "model": "claude-haiku-4-5-20251001",
+    "promptHash": "3b9b7e3a244b7188",
+    "promptVersion": "v1",
+    "datasetFilter": {
+      "limit": 2
+    },
+    "status": "completed",
+    "startedAt": "2026-05-01T16:18:32.659Z",
+    "finishedAt": "2026-05-01T10:48:32.726Z",
+    "aggregate": {
+      "cases": 2,
+      "fields": {
+        "plan": 0.9,
+        "vitals": 1,
+        "diagnoses": 1,
+        "follow_up": 0.5845070422535211,
+        "medications": 0.8333333333333333,
+        "chief_complaint": 0.630984477124183
+      },
+      "meanF1": 0.8248041421185063,
+      "hallucinationRate": 0,
+      "schemaInvalidRate": 0
+    },
+    "totals": {
+      "tokens": {
+        "input": 1465,
+        "output": 783,
+        "cache_read": 10318,
+        "cache_write": 0
+      },
+      "costUsd": 0.0064118000000000005,
+      "wallTimeMs": 49,
+      "cacheHitRate": 0.8756683357379276
+    },
+    "notes": null,
+    "createdAt": "2026-05-01T16:18:32.659Z"
+  },
+  "cases": [
+    {
+      "id": "SniZ1aWpEFoWpqdTa-1q6",
+      "runId": "xn3A5C01oDPW8YhM7dC1l",
+      "transcriptId": "case_001",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Supportive care with fluids and rest",
+          "Call if symptoms not improving in 7 days or fever spikes above 102°F"
+        ],
+        "vitals": {
+          "bp": "122/78",
+          "hr": 88,
+          "spo2": 98,
+          "temp_f": 100.4
+        },
+        "diagnoses": [
+          {
+            "icd10": "J06.9",
+            "description": "Viral upper respiratory infection"
+          }
+        ],
+        "follow_up": {
+          "reason": null,
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "400 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          },
+          {
+            "dose": null,
+            "name": "Saline nasal spray",
+            "route": "intranasal",
+            "frequency": null
+          }
+        ],
+        "chief_complaint": "Sore throat for 4 days with nasal congestion and mild dry cough"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8,
+          "recall": 0.6666666666666666,
+          "precision": 1
+        },
+        "meanF1": 0.7657407407407407,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.5,
+        "medications": {
+          "f1": 0.6666666666666666,
+          "recall": 1,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.6277777777777778
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 738,
+        "output": 365,
+        "cache_read": 5159,
+        "cache_write": 0
+      },
+      "costUsd": 0.0030789000000000003,
+      "wallTimeMs": 3386,
+      "error": null,
+      "startedAt": "2026-05-01T10:48:32.689Z",
+      "finishedAt": "2026-05-01T10:48:32.699Z"
+    },
+    {
+      "id": "YWYE0wInI8AEOeGe6TzOr",
+      "runId": "xn3A5C01oDPW8YhM7dC1l",
+      "transcriptId": "case_002",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start amoxicillin-clavulanate 875 mg PO twice daily for 7 days",
+          "Use saline rinse twice daily",
+          "Pseudoephedrine 30 mg PO every 6 hours as needed for congestion",
+          "Call if not significantly better in 5 days"
+        ],
+        "vitals": {
+          "bp": "118/76",
+          "hr": 82,
+          "spo2": 97,
+          "temp_f": 101.2
+        },
+        "diagnoses": [
+          {
+            "description": "Acute bacterial sinusitis"
+          }
+        ],
+        "follow_up": {
+          "reason": "Call if not significantly better in 5 days; otherwise no follow-up needed",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "875 mg",
+            "name": "Amoxicillin-clavulanate",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "30 mg",
+            "name": "Pseudoephedrine",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          }
+        ],
+        "chief_complaint": "Facial pressure and nasal congestion for 10 days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.8838675434962718,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6690140845070423,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6341911764705883
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 727,
+        "output": 418,
+        "cache_read": 5159,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033329,
+      "wallTimeMs": 3025,
+      "error": null,
+      "startedAt": "2026-05-01T10:48:32.689Z",
+      "finishedAt": "2026-05-01T10:48:32.722Z"
+    }
+  ]
+}

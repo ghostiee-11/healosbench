@@ -1,8 +1,8 @@
-import { auth } from "@test-evals/auth";
 import { env } from "@test-evals/env/server";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { logger } from "hono/logger";
+import { runsRoutes } from "./routes/runs";
 
 const app = new Hono();
 
@@ -17,10 +17,15 @@ app.use(
   }),
 );
 
-app.on(["POST", "GET"], "/api/auth/*", (c) => auth.handler(c.req.raw));
+app.get("/", (c) => c.json({ name: "healosbench", status: "ok" }));
+app.get("/healthz", (c) => c.text("ok"));
 
-app.get("/", (c) => {
-  return c.text("OK");
-});
+app.route("/api/v1/runs", runsRoutes);
 
-export default app;
+const port = env.PORT;
+console.log(`HEALOSBENCH server listening on :${port}`);
+
+export default {
+  port,
+  fetch: app.fetch,
+};

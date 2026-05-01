@@ -1,0 +1,4233 @@
+{
+  "run": {
+    "id": "ANqSAx5_6sgEzG_UqoOnC",
+    "strategy": "cot",
+    "model": "claude-haiku-4-5-20251001",
+    "promptHash": "47aee06dcafbef78",
+    "promptVersion": "v1",
+    "datasetFilter": {},
+    "status": "completed",
+    "startedAt": "2026-05-01T16:07:54.406Z",
+    "finishedAt": "2026-05-01T10:37:54.675Z",
+    "aggregate": {
+      "cases": 50,
+      "fields": {
+        "plan": 0.8308248973248972,
+        "vitals": 0.995,
+        "diagnoses": 0.8533333333333333,
+        "follow_up": 0.6855440603918699,
+        "medications": 0.5597142857142857,
+        "chief_complaint": 0.5567217935351796
+      },
+      "meanF1": 0.7468563950499276,
+      "hallucinationRate": 0.62,
+      "schemaInvalidRate": 0
+    },
+    "totals": {
+      "tokens": {
+        "input": 35886,
+        "output": 20631,
+        "cache_read": 247275,
+        "cache_write": 27475
+      },
+      "costUsd": 0.19811225000000005,
+      "wallTimeMs": 257,
+      "cacheHitRate": 0.8732664455910242
+    },
+    "notes": null,
+    "createdAt": "2026-05-01T16:07:54.406Z"
+  },
+  "cases": [
+    {
+      "id": "wPWIvO9F3DUX0XqtyAEF2",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_001",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Take ibuprofen 400 mg every 6 hours as needed for throat pain and fever",
+          "Drink plenty of fluids",
+          "Use saline nasal spray",
+          "Call if symptoms not improving in 7 days or fever spikes above 102°F"
+        ],
+        "vitals": {
+          "bp": "122/78",
+          "hr": 88,
+          "spo2": 98,
+          "temp_f": 100.4
+        },
+        "diagnoses": [
+          {
+            "description": "Viral upper respiratory infection"
+          }
+        ],
+        "follow_up": {
+          "reason": "Symptoms worsen",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "400 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          },
+          {
+            "dose": null,
+            "name": "Saline nasal spray",
+            "route": "intranasal",
+            "frequency": null
+          }
+        ],
+        "chief_complaint": "Sore throat for four days with nasal congestion and dry cough"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5714285714285715,
+          "recall": 0.6666666666666666,
+          "precision": 0.5
+        },
+        "meanF1": 0.8243388525959707,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0.6666666666666666,
+          "recall": 1,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.7079378774805867
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 744,
+        "output": 322,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0029035000000000003,
+      "wallTimeMs": 2599,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.449Z",
+      "finishedAt": "2026-05-01T10:37:54.466Z"
+    },
+    {
+      "id": "hWNlgVfGMFKTEGdj9XK94",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_002",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start amoxicillin-clavulanate 875 mg PO twice daily for 7 days",
+          "Use saline rinse twice daily",
+          "Take pseudoephedrine 30 mg PO every 6 hours as needed for congestion"
+        ],
+        "vitals": {
+          "bp": "118/76",
+          "hr": 82,
+          "spo2": 97,
+          "temp_f": 101.2
+        },
+        "diagnoses": [
+          {
+            "icd10": "J01.90",
+            "description": "Acute bacterial sinusitis"
+          }
+        ],
+        "follow_up": {
+          "reason": "Symptom re-evaluation; call if not significantly better",
+          "interval_days": 5
+        },
+        "medications": [
+          {
+            "dose": "875 mg",
+            "name": "Amoxicillin-clavulanate",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "30 mg",
+            "name": "Pseudoephedrine",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          }
+        ],
+        "chief_complaint": "Sinus pressure and nasal discharge for 10 days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8571428571428571,
+          "recall": 0.75,
+          "precision": 1
+        },
+        "meanF1": 0.78142499821914,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.14150943396226418,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6898976982097187
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 733,
+        "output": 413,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033475,
+      "wallTimeMs": 3013,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.449Z",
+      "finishedAt": "2026-05-01T10:37:54.468Z"
+    },
+    {
+      "id": "AOrudnzzh_dvSTahZljkq",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_003",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Order rapid strep test today",
+          "Start penicillin V 500 mg four times daily for 10 days if rapid strep positive",
+          "Take acetaminophen 500 mg every 6 hours as needed for pain and fever",
+          "Gargle with warm salt water",
+          "Rest"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "J02.0",
+            "description": "Strep pharyngitis (presumed)"
+          }
+        ],
+        "follow_up": {
+          "reason": "Symptom re-evaluation if not improved on antibiotics",
+          "interval_days": 3
+        },
+        "medications": [
+          {
+            "dose": "500 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          },
+          {
+            "dose": "500 mg",
+            "name": "Penicillin V",
+            "route": "PO",
+            "frequency": "four times daily"
+          }
+        ],
+        "chief_complaint": "Sore throat with difficulty swallowing since yesterday"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.6,
+          "recall": 0.6,
+          "precision": 0.6
+        },
+        "meanF1": 0.5560778727445393,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.7364672364672364
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Strep pharyngitis (presumed)",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 694,
+        "output": 413,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033085000000000002,
+      "wallTimeMs": 3283,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.459Z",
+      "finishedAt": "2026-05-01T10:37:54.483Z"
+    },
+    {
+      "id": "5Wq0S94XSltmE-s_NdCis",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_004",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start albuterol inhaler 2 puffs every 4 to 6 hours as needed for wheeze and cough",
+          "Start benzonatate 100 mg three times daily for cough suppression",
+          "Return if cough persists beyond 4 weeks or if fever develops for chest X-ray evaluation"
+        ],
+        "vitals": {
+          "bp": "124/80",
+          "hr": 92,
+          "spo2": 95,
+          "temp_f": 99.8
+        },
+        "diagnoses": [
+          {
+            "icd10": "J20.9",
+            "description": "Post-viral acute bronchitis with bronchospasm"
+          }
+        ],
+        "follow_up": {
+          "reason": "Cough re-evaluation if symptoms persist beyond 4 weeks or fever develops",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": null,
+            "name": "Albuterol",
+            "route": "inhaled",
+            "frequency": "every 4 to 6 hours as needed"
+          },
+          {
+            "dose": "100 mg",
+            "name": "Benzonatate",
+            "route": "PO",
+            "frequency": "three times daily"
+          }
+        ],
+        "chief_complaint": "Cough for three weeks"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.8513302034428795,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.7746478873239436,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.8333333333333333
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 728,
+        "output": 426,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034075,
+      "wallTimeMs": 3179,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.459Z",
+      "finishedAt": "2026-05-01T10:37:54.473Z"
+    },
+    {
+      "id": "6_SFLpk8KwM8v6q_vrLwY",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_005",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start amoxicillin 400 mg PO twice daily for 10 days",
+          "Give children's ibuprofen 5 mL every 6 hours as needed for pain and fever",
+          "Return if symptoms do not improve in 48 to 72 hours or worsen"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": 118,
+          "spo2": 99,
+          "temp_f": 102.6
+        },
+        "diagnoses": [
+          {
+            "icd10": "H66.001",
+            "description": "Acute otitis media, right ear"
+          }
+        ],
+        "follow_up": {
+          "reason": "Return if symptoms do not improve in 48 to 72 hours or worsen",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "400 mg",
+            "name": "Amoxicillin",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "5 mL",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Right ear pain with crying overnight and runny nose for one week"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.7821847138337646,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.7950819672131147,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.3980263157894737
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Acute otitis media, right ear",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 708,
+        "output": 419,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033525,
+      "wallTimeMs": 6825,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.467Z",
+      "finishedAt": "2026-05-01T10:37:54.478Z"
+    },
+    {
+      "id": "5r_2IwBGPMLW2vTHc95Zg",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_006",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Stop loratadine",
+          "Start fluticasone nasal spray, two sprays in each nostril once daily",
+          "Add cetirizine 10 mg at bedtime",
+          "Start ketotifen ophthalmic drops, one drop in each eye twice daily as needed",
+          "If symptoms persist in three weeks, message provider for possible allergy testing or referral"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "J30.9",
+            "description": "Allergic rhinitis, seasonal"
+          }
+        ],
+        "follow_up": {
+          "reason": "If symptoms persist after three weeks of treatment, contact for allergy testing or referral",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": null,
+            "name": "Loratadine",
+            "route": "PO",
+            "frequency": null
+          },
+          {
+            "dose": null,
+            "name": "Fluticasone",
+            "route": "inhaled",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Cetirizine",
+            "route": "PO",
+            "frequency": "at bedtime"
+          },
+          {
+            "dose": null,
+            "name": "Ketotifen",
+            "route": "topical",
+            "frequency": "twice daily as needed"
+          }
+        ],
+        "chief_complaint": "Seasonal allergies with itchy eyes, sneezing, and nasal congestion for two weeks"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.7527472527472527,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.6166666666666667,
+        "medications": {
+          "f1": 0.28571428571428575,
+          "recall": 0.3333333333333333,
+          "precision": 0.25
+        },
+        "chief_complaint": 0.6141025641025641
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Allergic rhinitis, seasonal",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 691,
+        "output": 515,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0038155,
+      "wallTimeMs": 3696,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.470Z",
+      "finishedAt": "2026-05-01T10:37:54.490Z"
+    },
+    {
+      "id": "qo_3wvLZOnG8O8cXVhmUH",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_007",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start oseltamivir 75 mg PO twice daily for 5 days",
+          "Start acetaminophen 650 mg PO every 6 hours as needed for symptom relief",
+          "Push fluids and rest",
+          "Recheck SpO2 at home; go to ER if drops below 92% or shortness of breath worsens"
+        ],
+        "vitals": {
+          "bp": "128/84",
+          "hr": 104,
+          "spo2": 94,
+          "temp_f": 101.8
+        },
+        "diagnoses": [
+          {
+            "description": "Influenza A"
+          }
+        ],
+        "follow_up": {
+          "reason": "Symptom re-evaluation",
+          "interval_days": 3
+        },
+        "medications": [
+          {
+            "dose": "75 mg",
+            "name": "Oseltamivir",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "650 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Body aches, fever, headache, and dry cough for three days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.888888888888889,
+          "recall": 0.8,
+          "precision": 1
+        },
+        "meanF1": 0.8875000000000001,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.625,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.8111111111111111
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Influenza A",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 712,
+        "output": 414,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033315,
+      "wallTimeMs": 2858,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.474Z",
+      "finishedAt": "2026-05-01T10:37:54.501Z"
+    },
+    {
+      "id": "k0MYYuk-RRQvAAE6LzODM",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_008",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Rest and increase fluid intake",
+          "Isolate per CDC guidance",
+          "Return to work when fever-free for 24 hours without medication and symptoms improving, generally around day 5 with masking through day 10",
+          "Call if shortness of breath or worsening symptoms develop"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": 99.5
+        },
+        "diagnoses": [
+          {
+            "description": "COVID-19 infection"
+          }
+        ],
+        "follow_up": {
+          "reason": null,
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "500 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Positive COVID-19 test with runny nose, mild cough, and low fever for two days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "meanF1": 0.7783333333333333,
+        "vitals": 0.75,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.42
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "COVID-19 infection",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 691,
+        "output": 341,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0029454999999999998,
+      "wallTimeMs": 2888,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.485Z",
+      "finishedAt": "2026-05-01T10:37:54.497Z"
+    },
+    {
+      "id": "MUzMVStoxAMbM4R8eW4jj",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_009",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Use oral rehydration solution, sipping slowly",
+          "BRAT diet as tolerated",
+          "Avoid dairy for 48 hours",
+          "Seek urgent care if unable to keep fluids down for more than 12 hours, develop bloody stools, or experience severe abdominal pain"
+        ],
+        "vitals": {
+          "bp": "110/68",
+          "hr": 96,
+          "spo2": 99,
+          "temp_f": 100.2
+        },
+        "diagnoses": [
+          {
+            "icd10": "A09",
+            "description": "Acute viral or food-borne gastroenteritis"
+          }
+        ],
+        "follow_up": {
+          "reason": "If symptoms worsen (persistent inability to tolerate fluids, bloody stools, severe abdominal pain)",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "4 mg",
+            "name": "Ondansetron",
+            "route": "SL",
+            "frequency": "every 8 hours as needed"
+          }
+        ],
+        "chief_complaint": "Nausea, vomiting, and diarrhea since yesterday afternoon"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.888888888888889,
+          "recall": 0.8,
+          "precision": 1
+        },
+        "meanF1": 0.8922632397809703,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.5957446808510638,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.868945868945869
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 747,
+        "output": 384,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032165,
+      "wallTimeMs": 2820,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.490Z",
+      "finishedAt": "2026-05-01T10:37:54.512Z"
+    },
+    {
+      "id": "9EiBhxJysYYs3MrnVXmae",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_010",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Continue omeprazole 20 mg once daily, take 30 minutes before breakfast",
+          "Reinforce lifestyle modifications: finish dinner at least 3 hours before bed, elevate head of bed, avoid late-night snacks",
+          "Plan to taper off omeprazole in 8 to 12 weeks if symptoms remain controlled"
+        ],
+        "vitals": {
+          "bp": "132/86",
+          "hr": 78,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "K21.9",
+            "description": "Gastroesophageal reflux disease"
+          }
+        ],
+        "follow_up": {
+          "reason": "Reflux recheck and discuss tapering plan",
+          "interval_days": 90
+        },
+        "medications": [
+          {
+            "dose": "20 mg",
+            "name": "Omeprazole",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Gastroesophageal reflux disease follow-up"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8571428571428571,
+          "recall": 0.75,
+          "precision": 1
+        },
+        "meanF1": 0.8435515873015872,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.875,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.3291666666666666
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Gastroesophageal reflux disease",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 676,
+        "output": 370,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0030755,
+      "wallTimeMs": 3046,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.491Z",
+      "finishedAt": "2026-05-01T10:37:54.517Z"
+    },
+    {
+      "id": "ufDEBk-Xe0O-CmhvNuBkY",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_011",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start psyllium husk 1 tablespoon daily, increase to twice daily if needed",
+          "Start polyethylene glycol 17 grams daily for 2 weeks, then taper",
+          "Increase water intake to at least 64 ounces daily",
+          "Increase dietary fiber and eat more vegetables",
+          "Walk daily",
+          "Return if any blood in stool, unintentional weight loss, or severe pain develops"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "K59.00",
+            "description": "Constipation, unspecified"
+          }
+        ],
+        "follow_up": {
+          "reason": "Constipation reassessment",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "1 tablespoon",
+            "name": "Psyllium husk",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "17 grams",
+            "name": "Polyethylene glycol",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Constipation for a couple months with hard and painful stools occurring once every 4-5 days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5454545454545454,
+          "recall": 0.6,
+          "precision": 0.5
+        },
+        "meanF1": 0.5468879268879269,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.8200000000000001,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.41587301587301584
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Constipation, unspecified",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 738,
+        "output": 448,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0035275,
+      "wallTimeMs": 3313,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.492Z",
+      "finishedAt": "2026-05-01T10:37:54.510Z"
+    },
+    {
+      "id": "VKT8MIiSsYDKljvr3ZOug",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_012",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start low-FODMAP diet trial for 4 to 6 weeks with educational resources",
+          "Start dicyclomine 10 mg three times daily before meals for cramping",
+          "Start simethicone 125 mg with meals as needed for bloating",
+          "Recommend mindfulness or 20 minutes of walking daily for stress management"
+        ],
+        "vitals": {
+          "bp": "116/72",
+          "hr": 80,
+          "spo2": null,
+          "temp_f": 98.4
+        },
+        "diagnoses": [
+          {
+            "description": "Irritable bowel syndrome, current episode"
+          }
+        ],
+        "follow_up": {
+          "reason": "Assess response to low-FODMAP diet trial and determine need for further workup",
+          "interval_days": 42
+        },
+        "medications": [
+          {
+            "dose": "10 mg",
+            "name": "Dicyclomine",
+            "route": "PO",
+            "frequency": "three times daily"
+          },
+          {
+            "dose": "125 mg",
+            "name": "Simethicone",
+            "route": "PO",
+            "frequency": "as needed"
+          }
+        ],
+        "chief_complaint": "Irritable bowel syndrome flare with bloating, alternating diarrhea and constipation, and crampy abdominal pain for 3 weeks"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.692984792984793,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6168831168831168,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.5410256410256411
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Irritable bowel syndrome, current episode",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 701,
+        "output": 438,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034405000000000004,
+      "wallTimeMs": 3115,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.502Z",
+      "finishedAt": "2026-05-01T10:37:54.524Z"
+    },
+    {
+      "id": "eVga89OIU3UiaAQaI4Lc2",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_013",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Low-fat diet",
+          "Order abdominal ultrasound today",
+          "Order CBC",
+          "Order comprehensive metabolic panel",
+          "Order lipase to rule out pancreatitis",
+          "Call patient with results",
+          "Likely surgery referral if gallstones confirmed",
+          "Advise to go to ER if pain becomes constant, fevers develop, or jaundice appears"
+        ],
+        "vitals": {
+          "bp": "138/88",
+          "hr": 102,
+          "spo2": 98,
+          "temp_f": 100.6
+        },
+        "diagnoses": [
+          {
+            "description": "Biliary colic"
+          },
+          {
+            "description": "Cholecystitis, early"
+          }
+        ],
+        "follow_up": {
+          "reason": "Results review and surgical consultation if indicated",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "600 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Right upper quadrant pain with radiation to right shoulder blade for 1 day after greasy meal"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "precision": 0.625
+        },
+        "meanF1": 0.6399151334036487,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6415094339622642,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.483695652173913
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[1].description",
+          "value": "Cholecystitis, early",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 746,
+        "output": 399,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032905,
+      "wallTimeMs": 3126,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.513Z",
+      "finishedAt": "2026-05-01T10:37:54.531Z"
+    },
+    {
+      "id": "5dT42cNT97DBdlrAxoGoL",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_014",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Increase fluid and fiber intake",
+          "Use sitz bath twice daily for 10 to 15 minutes",
+          "Apply hydrocortisone 1% cream twice daily for up to a week",
+          "Start docusate 100 mg twice daily as a stool softener",
+          "Return for examination if bleeding does not resolve in 2 weeks, becomes heavier, or dark stools develop"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "External hemorrhoids with constipation"
+          }
+        ],
+        "follow_up": {
+          "reason": "If bleeding does not resolve in 2 weeks, becomes heavier, or dark stools develop",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": null,
+            "name": "Hydrocortisone 1%",
+            "route": "topical",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "100 mg",
+            "name": "Docusate",
+            "route": "PO",
+            "frequency": "twice daily"
+          }
+        ],
+        "chief_complaint": "Bright red blood on toilet paper with itching and discomfort for one week"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.7460045662100456,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.5,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.476027397260274
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "External hemorrhoids with constipation",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 688,
+        "output": 424,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033575,
+      "wallTimeMs": 3277,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.518Z",
+      "finishedAt": "2026-05-01T10:37:54.548Z"
+    },
+    {
+      "id": "VtVoBIfbYywAEf5ebxA-L",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_015",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Increase metformin to 2000 mg twice daily (maximum effective dose)",
+          "Start empagliflozin 10 mg once daily",
+          "Continue atorvastatin 40 mg at bedtime",
+          "Continue lisinopril 10 mg once daily",
+          "Counsel on genital yeast infection risk with empagliflozin and adequate fluid intake",
+          "Order basic metabolic panel before 3-month follow-up visit",
+          "Remind patient to complete annual eye exam"
+        ],
+        "vitals": {
+          "bp": "134/82",
+          "hr": 76,
+          "spo2": 99,
+          "temp_f": 98.2
+        },
+        "diagnoses": [
+          {
+            "icd10": "E11.65",
+            "description": "Type 2 diabetes mellitus with elevated hemoglobin A1c"
+          }
+        ],
+        "follow_up": {
+          "reason": "A1c recheck",
+          "interval_days": 90
+        },
+        "medications": [
+          {
+            "dose": "2000 mg",
+            "name": "Metformin",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Empagliflozin",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "40 mg",
+            "name": "Atorvastatin",
+            "route": "PO",
+            "frequency": "at bedtime"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Lisinopril",
+            "route": "PO",
+            "frequency": "once a day"
+          }
+        ],
+        "chief_complaint": "Type 2 diabetes mellitus follow-up for medication review"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.923076923076923,
+          "recall": 1,
+          "precision": 0.8571428571428571
+        },
+        "meanF1": 0.9104118104118104,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.5393939393939393
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Type 2 diabetes mellitus with elevated hemoglobin A1c",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 736,
+        "output": 560,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0040855,
+      "wallTimeMs": 3545,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.525Z",
+      "finishedAt": "2026-05-01T10:37:54.543Z"
+    },
+    {
+      "id": "C0xYUpPYK-Qo5L6d6qih7",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_016",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start losartan 25 mg once daily",
+          "Stop naproxen due to hypertensive effect; substitute acetaminophen 650 mg up to four times daily as needed",
+          "Reduce dietary sodium to under 2 grams per day",
+          "Exercise: aim for 30 minutes of walking five days per week",
+          "Obtain home BP cuff if not already available and log readings twice daily",
+          "Order basic metabolic panel to assess kidney function on losartan"
+        ],
+        "vitals": {
+          "bp": "152/96",
+          "hr": 84,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "I10",
+            "description": "Essential hypertension"
+          }
+        ],
+        "follow_up": {
+          "reason": "Blood pressure recheck",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "5 mg",
+            "name": "Amlodipine",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "25 mg",
+            "name": "Losartan",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "650 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "up to four times daily as needed"
+          }
+        ],
+        "chief_complaint": "Elevated blood pressure"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5714285714285715,
+          "recall": 0.5,
+          "precision": 0.6666666666666666
+        },
+        "meanF1": 0.7341269841269842,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.8333333333333333
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Essential hypertension",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 730,
+        "output": 479,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0036745000000000002,
+      "wallTimeMs": 3532,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.525Z",
+      "finishedAt": "2026-05-01T10:37:54.554Z"
+    },
+    {
+      "id": "7WbMb3TnDWhyB3QBjs02T",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_017",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start atorvastatin 20 mg once daily at bedtime",
+          "Continue Mediterranean-style diet with fewer refined carbohydrates",
+          "Increase to 150 minutes of moderate exercise weekly",
+          "Recheck lipid panel and ALT in 3 months"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "E78.5",
+            "description": "Hyperlipidemia with elevated LDL cholesterol"
+          }
+        ],
+        "follow_up": {
+          "reason": "Lipid panel and ALT recheck; assess response to atorvastatin",
+          "interval_days": 90
+        },
+        "medications": [
+          {
+            "dose": "20 mg",
+            "name": "Atorvastatin",
+            "route": "PO",
+            "frequency": "once daily at bedtime"
+          }
+        ],
+        "chief_complaint": "Lipid follow-up with elevated LDL cholesterol"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.8004943502824858,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.6779661016949152,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.125
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Hyperlipidemia with elevated LDL cholesterol",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 689,
+        "output": 367,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0030735000000000003,
+      "wallTimeMs": 3014,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.526Z",
+      "finishedAt": "2026-05-01T10:37:54.537Z"
+    },
+    {
+      "id": "lxcbq1eMSmI_FLmDk0YPQ",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_018",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Increase furosemide to 40 mg once daily for 1 week, then return to 20 mg if weight improves",
+          "Continue carvedilol 12.5 mg twice daily",
+          "Continue sacubitril-valsartan 49/51 mg twice daily",
+          "Continue spironolactone 25 mg once daily",
+          "Restrict sodium to less than 2 grams per day",
+          "Restrict fluid intake to 2 liters per day",
+          "Daily morning weights; call if gain more than 3 pounds in a day or 5 pounds in a week",
+          "Order basic metabolic panel in 2 weeks to check potassium and kidney function"
+        ],
+        "vitals": {
+          "bp": "118/74",
+          "hr": 72,
+          "spo2": 96,
+          "temp_f": 98
+        },
+        "diagnoses": [
+          {
+            "description": "Congestive heart failure"
+          }
+        ],
+        "follow_up": {
+          "reason": "CHF follow-up",
+          "interval_days": 42
+        },
+        "medications": [
+          {
+            "dose": "40 mg",
+            "name": "Furosemide",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "12.5 mg",
+            "name": "Carvedilol",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "49/51 mg",
+            "name": "Sacubitril-valsartan",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "25 mg",
+            "name": "Spironolactone",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Congestive heart failure check-in with recent weight gain"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.7999999999999999,
+          "recall": 0.8571428571428571,
+          "precision": 0.75
+        },
+        "meanF1": 0.9031746031746032,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6190476190476191
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Congestive heart failure",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 744,
+        "output": 590,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0042435,
+      "wallTimeMs": 3561,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.544Z",
+      "finishedAt": "2026-05-01T10:37:54.563Z"
+    },
+    {
+      "id": "1LHnYBYflOnaY1UWTMjMY",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_019",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Order basic metabolic panel and CBC in 2 months",
+          "Continue apixaban 5 mg twice daily",
+          "Continue metoprolol succinate 50 mg once daily"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "I48.91",
+            "description": "Atrial fibrillation, controlled"
+          }
+        ],
+        "follow_up": {
+          "reason": "AFib management",
+          "interval_days": 180
+        },
+        "medications": [
+          {
+            "dose": "5 mg",
+            "name": "Apixaban",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "50 mg",
+            "name": "Metoprolol succinate",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Atrial fibrillation follow-up on anticoagulation"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.9454787234042553,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6728723404255319
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Atrial fibrillation, controlled",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 638,
+        "output": 372,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0030475000000000003,
+      "wallTimeMs": 2676,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.548Z",
+      "finishedAt": "2026-05-01T10:37:54.566Z"
+    },
+    {
+      "id": "3Opz1SlSdQC08QLohH0vr",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_020",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Initiate structured lifestyle modification with goal of 7-10% body weight loss over 6 months",
+          "Counsel on plate method: half vegetables, quarter lean protein, quarter complex carbohydrates",
+          "Advise elimination of sugary drinks",
+          "Recommend 150 minutes of moderate-intensity aerobic exercise weekly",
+          "Recommend 2 days of strength training weekly",
+          "Refer to dietitian",
+          "Repeat fasting glucose, lipid panel, and hemoglobin A1c in 3 months"
+        ],
+        "vitals": {
+          "bp": "138/88",
+          "hr": 78,
+          "spo2": 98,
+          "temp_f": 98.4
+        },
+        "diagnoses": [
+          {
+            "icd10": "Z13.220",
+            "description": "Metabolic syndrome"
+          }
+        ],
+        "follow_up": {
+          "reason": "Reassess metabolic parameters and weight loss progress; consider metformin if no improvement",
+          "interval_days": 90
+        },
+        "medications": [],
+        "chief_complaint": "Metabolic syndrome evaluation and lifestyle counseling"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.6153846153846153,
+          "recall": 0.6666666666666666,
+          "precision": 0.5714285714285714
+        },
+        "meanF1": 0.8072683489350156,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6263736263736264,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6018518518518519
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 705,
+        "output": 371,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0031095000000000003,
+      "wallTimeMs": 2778,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.548Z",
+      "finishedAt": "2026-05-01T10:37:54.569Z"
+    },
+    {
+      "id": "NXfW0BPExfpU1MfvEBVQZ",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_021",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Continue ibuprofen 600 mg PO three times daily with food for 7-10 days",
+          "Prescribe cyclobenzaprine 10 mg PO at bedtime as needed for muscle spasm",
+          "Advise staying active with regular walking and avoid bed rest",
+          "Use heat for symptom relief",
+          "Do not order MRI in first 6 weeks unless red flags develop"
+        ],
+        "vitals": {
+          "bp": "124/78",
+          "hr": 72,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "M54.5",
+            "description": "Acute mechanical low back strain"
+          }
+        ],
+        "follow_up": {
+          "reason": "Reassess if not significantly better or if leg weakness, numbness, or bowel/bladder changes develop",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "600 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "three times daily"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Cyclobenzaprine",
+            "route": "PO",
+            "frequency": "at bedtime as needed"
+          }
+        ],
+        "chief_complaint": "Acute low back pain after lifting a couch on Saturday"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8000000000000002,
+          "recall": 0.8,
+          "precision": 0.8
+        },
+        "meanF1": 0.6970328405627959,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.19587628865979384,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.6863207547169812
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 716,
+        "output": 446,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034955000000000003,
+      "wallTimeMs": 3242,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.564Z",
+      "finishedAt": "2026-05-01T10:37:54.573Z"
+    },
+    {
+      "id": "_iPmQoT5tf3LV9srv1aeT",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_022",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start acetaminophen 1000 mg three times daily as needed",
+          "Start topical diclofenac 1% gel to knee four times daily",
+          "Refer to physical therapy for quadriceps strengthening",
+          "Recommend low-impact exercise including swimming and stationary bike",
+          "Recommend weight loss of 5-10 pounds",
+          "Consider intra-articular steroid injection if no improvement in 6 weeks"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "M17.11",
+            "description": "Osteoarthritis of right knee"
+          }
+        ],
+        "follow_up": {
+          "reason": "Evaluate knee pain response to treatment",
+          "interval_days": 42
+        },
+        "medications": [
+          {
+            "dose": "1000 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "three times daily as needed"
+          },
+          {
+            "dose": "1%",
+            "name": "Diclofenac",
+            "route": "topical",
+            "frequency": "four times a day"
+          }
+        ],
+        "chief_complaint": "Right knee pain with stair climbing and morning stiffness for one year"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.781547619047619,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.625,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.5642857142857143
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Osteoarthritis of right knee",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 715,
+        "output": 440,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034645,
+      "wallTimeMs": 4235,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.564Z",
+      "finishedAt": "2026-05-01T10:37:54.581Z"
+    },
+    {
+      "id": "vf3vCU1JUYpYsnaTt7lcT",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_023",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Take naproxen 500 mg twice daily with food for 2 weeks",
+          "Rest from overhead activity",
+          "Ice shoulder 15–20 minutes a few times daily",
+          "Refer to physical therapy for rotator cuff strengthening and posture work",
+          "Consider subacromial corticosteroid injection if not improving after 6 weeks of PT"
+        ],
+        "vitals": {
+          "bp": "122/78",
+          "hr": 78,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "M75.10",
+            "description": "Rotator cuff impingement with supraspinatus tendinopathy"
+          }
+        ],
+        "follow_up": {
+          "reason": "Rotator cuff impingement re-evaluation",
+          "interval_days": 42
+        },
+        "medications": [
+          {
+            "dose": "500 mg",
+            "name": "Naproxen",
+            "route": "PO",
+            "frequency": "twice daily"
+          }
+        ],
+        "chief_complaint": "Right shoulder pain with overhead reaching and sleeping, started 2 weeks ago"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.7112512512512512,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.7297297297297297,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.5377777777777778
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 712,
+        "output": 389,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032064999999999997,
+      "wallTimeMs": 3807,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.569Z",
+      "finishedAt": "2026-05-01T10:37:54.577Z"
+    },
+    {
+      "id": "Yh1uZr1rrSNMJ72zBELhA",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_024",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Rest, ice 20 minutes every 2 to 3 hours for first 48 hours",
+          "Compression with ACE wrap",
+          "Elevation",
+          "Use crutches if needed; weight-bear as tolerated",
+          "Start ankle range-of-motion exercises in a few days",
+          "Return imaging (X-ray) if pain or swelling not improving in 7 to 10 days"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "S93.402A",
+            "description": "Grade 2 lateral ankle sprain, left"
+          }
+        ],
+        "follow_up": {
+          "reason": "If pain or swelling not improving in 7 to 10 days, return for imaging",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "400 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Left ankle sprain from basketball injury yesterday with immediate swelling"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.7272727272727272,
+          "recall": 0.8,
+          "precision": 0.6666666666666666
+        },
+        "meanF1": 0.7742401492401493,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.5,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.41816816816816815
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 728,
+        "output": 400,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032775,
+      "wallTimeMs": 2899,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.570Z",
+      "finishedAt": "2026-05-01T10:37:54.591Z"
+    },
+    {
+      "id": "dsuPwyXayF4738dpv-mPg",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_025",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Calf and plantar fascia stretching exercises",
+          "Wear supportive shoes, avoid walking barefoot at home",
+          "Over-the-counter heel cushions",
+          "Naproxen 220 mg twice daily with food for 10 days",
+          "Consider night splint if symptoms persist after a few weeks",
+          "Return in 8 weeks for re-evaluation; consider physical therapy referral or steroid injection if not improving"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "M72.2",
+            "description": "Plantar fasciitis"
+          }
+        ],
+        "follow_up": {
+          "reason": "Symptom re-evaluation and consider PT referral or steroid injection if no progress",
+          "interval_days": 56
+        },
+        "medications": [
+          {
+            "dose": "220 mg",
+            "name": "Naproxen",
+            "route": "PO",
+            "frequency": "twice a day"
+          }
+        ],
+        "chief_complaint": "Right heel pain for six weeks, worse in the morning and after prolonged sitting"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.6234370053814499,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.16049382716049382,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.5801282051282051
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 697,
+        "output": 399,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032415,
+      "wallTimeMs": 8140,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.573Z",
+      "finishedAt": "2026-05-01T10:37:54.587Z"
+    },
+    {
+      "id": "JIhREBzTErLF1QpRAE3FM",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_026",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start sertraline 25 mg once daily for 1 week, then increase to 50 mg once daily",
+          "Refer to cognitive behavioral therapy",
+          "Sleep hygiene: maintain regular sleep schedule, no screens 1 hour before bed",
+          "Call sooner if worsening mood or thoughts of self-harm"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "F41.1",
+            "description": "Generalized anxiety disorder, severe"
+          }
+        ],
+        "follow_up": {
+          "reason": "Medication tolerance and symptom reassessment",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "25 mg for 1 week, then 50 mg",
+            "name": "Sertraline",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Anxiety for several months with insomnia, chest tightness, and panic attacks"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.6413163163163164,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0.6666666666666666,
+          "recall": 0.5,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.7555555555555555,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.42567567567567566
+      },
+      "hallucinations": [
+        {
+          "path": "medications[0].dose",
+          "value": "25 mg for 1 week, then 50 mg",
+          "reason": "dose not in transcript"
+        },
+        {
+          "path": "diagnoses[0].description",
+          "value": "Generalized anxiety disorder, severe",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 711,
+        "output": 373,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0031255000000000002,
+      "wallTimeMs": 2838,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.582Z",
+      "finishedAt": "2026-05-01T10:37:54.598Z"
+    },
+    {
+      "id": "NW_xmuSoHTNZnjowOzXNl",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_027",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Continue fluoxetine 20 mg once daily",
+          "Continue weekly therapy",
+          "Recommend at least 9 to 12 months of medication once well to prevent relapse",
+          "Call sooner if mood worsens or any thoughts of self-harm"
+        ],
+        "vitals": {
+          "bp": "118/74",
+          "hr": 70,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "F32.9",
+            "description": "Major depressive disorder, single episode, in partial remission"
+          }
+        ],
+        "follow_up": {
+          "reason": "Mood re-evaluation",
+          "interval_days": 56
+        },
+        "medications": [
+          {
+            "dose": "20 mg",
+            "name": "Fluoxetine",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Depression follow-up with mood improvement"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.862359849088687,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.6470588235294117,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.52710027100271
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Major depressive disorder, single episode, in partial remission",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 671,
+        "output": 344,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0029405,
+      "wallTimeMs": 2367,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.583Z",
+      "finishedAt": "2026-05-01T10:37:54.602Z"
+    },
+    {
+      "id": "mHU3duSOgWXhMq8-jQGVy",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_028",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Implement sleep hygiene changes: no caffeine after noon, remove phones from bed, establish wind-down routine 1 hour before bed",
+          "Maintain consistent wake time including weekends",
+          "Start melatonin 3 mg before bedtime for 2 weeks",
+          "Refer to CBT-I app for cognitive behavioral therapy for insomnia",
+          "Reassess in 4 weeks; consider trazodone if sleep remains inadequate"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "G47.00",
+            "description": "Insomnia, unspecified"
+          }
+        ],
+        "follow_up": {
+          "reason": "Insomnia reassessment and medication review",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "3 mg",
+            "name": "Melatonin",
+            "route": "PO",
+            "frequency": "once daily at bedtime"
+          }
+        ],
+        "chief_complaint": "Insomnia for two months with difficulty falling asleep and frequent nocturnal awakenings"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5454545454545454,
+          "recall": 0.5,
+          "precision": 0.6
+        },
+        "meanF1": 0.6117204016913319,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.7441860465116279,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.3806818181818182
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Insomnia, unspecified",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 700,
+        "output": 401,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032545,
+      "wallTimeMs": 3032,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.588Z",
+      "finishedAt": "2026-05-01T10:37:54.614Z"
+    },
+    {
+      "id": "wYrLqOF1eUwkip0Q2vsTf",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_029",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Continue methylphenidate ER 20 mg in the morning",
+          "Start immediate-release methylphenidate 10 mg at 1 pm, not later than 2 pm",
+          "Continue therapy and workplace strategies",
+          "Monitor blood pressure and heart rate",
+          "Call if any chest pain or palpitations"
+        ],
+        "vitals": {
+          "bp": "124/80",
+          "hr": 84,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Attention-deficit/hyperactivity disorder"
+          }
+        ],
+        "follow_up": {
+          "reason": "ADHD medication monitoring and efficacy reassessment",
+          "interval_days": 56
+        },
+        "medications": [
+          {
+            "dose": "20 mg",
+            "name": "Methylphenidate ER",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Methylphenidate",
+            "route": "PO",
+            "frequency": "once daily at 1 pm"
+          }
+        ],
+        "chief_complaint": "Attention-deficit/hyperactivity disorder follow-up with inadequate afternoon medication coverage"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.6756546644844518,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6730769230769231,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.38085106382978723
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Attention-deficit/hyperactivity disorder",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 682,
+        "output": 412,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032915,
+      "wallTimeMs": 2918,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.598Z",
+      "finishedAt": "2026-05-01T10:37:54.609Z"
+    },
+    {
+      "id": "1B4qgCDv6ulitCNSnUHE5",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_030",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Administer DTaP, IPV, MMR, and varicella boosters today (two injections in each thigh)",
+          "Administer annual influenza shot",
+          "Limit screen time to under one hour per day",
+          "Encourage family meals and outdoor play",
+          "Brush teeth twice daily",
+          "Schedule dental visit every 6 months"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": 96,
+          "spo2": null,
+          "temp_f": 98.6
+        },
+        "diagnoses": [],
+        "follow_up": {
+          "reason": "Next well-child visit at age 5",
+          "interval_days": 365
+        },
+        "medications": [
+          {
+            "dose": "160 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "as needed"
+          }
+        ],
+        "chief_complaint": "Well-child visit for 4-year-old"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.9090909090909091,
+          "recall": 1,
+          "precision": 0.8333333333333334
+        },
+        "meanF1": 0.5836785341095686,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.896551724137931,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.6964285714285714
+      },
+      "hallucinations": [
+        {
+          "path": "medications[0].name",
+          "value": "Acetaminophen",
+          "reason": "med name not in transcript"
+        }
+      ],
+      "tokens": {
+        "input": 729,
+        "output": 336,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0029585,
+      "wallTimeMs": 2623,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.603Z",
+      "finishedAt": "2026-05-01T10:37:54.618Z"
+    },
+    {
+      "id": "t-ZKn4KCKPWDfQvAEebzV",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_031",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Alternate ibuprofen and acetaminophen as needed for discomfort",
+          "Encourage fluid intake with popsicles, diluted juice, and electrolyte drinks",
+          "Return to ER if develops lethargy, unable to drink, stiff neck, persistent vomiting, non-blanching rash, or fever persisting >5 days"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": 132,
+          "spo2": 98,
+          "temp_f": 103.4
+        },
+        "diagnoses": [
+          {
+            "icd10": "R50.9",
+            "description": "Viral syndrome with fever"
+          }
+        ],
+        "follow_up": {
+          "reason": "Call if concerned; no scheduled follow-up",
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "5 mL",
+            "name": "Ibuprofen, children's",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          },
+          {
+            "dose": "5 mL",
+            "name": "Acetaminophen, children's",
+            "route": "PO",
+            "frequency": "every 4 to 6 hours"
+          }
+        ],
+        "chief_complaint": "Fever for one day"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "precision": 0.6666666666666666
+        },
+        "meanF1": 0.5957049486461251,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.5,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.40756302521008403
+      },
+      "hallucinations": [
+        {
+          "path": "medications[0].name",
+          "value": "Ibuprofen, children's",
+          "reason": "med name not in transcript"
+        },
+        {
+          "path": "medications[1].name",
+          "value": "Acetaminophen, children's",
+          "reason": "med name not in transcript"
+        }
+      ],
+      "tokens": {
+        "input": 768,
+        "output": 424,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034375,
+      "wallTimeMs": 3054,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.603Z",
+      "finishedAt": "2026-05-01T10:37:54.624Z"
+    },
+    {
+      "id": "gEGekVZC2n3TwkUYxp1C_",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_032",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Administer nebulized albuterol 2.5 mg with ipratropium 0.5 mg in clinic",
+          "Start prednisolone 20 mg PO once daily for 5 days",
+          "Albuterol HFA 2 puffs every 4 hours at home through tomorrow, then taper as symptoms improve",
+          "Continue fluticasone 88 mcg two puffs twice daily; reinforce adherence with alarm reminder",
+          "Emergency evaluation if retractions worsen, inability to speak in full sentences, or SpO2 drops below 90%"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": 124,
+          "spo2": 92,
+          "temp_f": 99
+        },
+        "diagnoses": [
+          {
+            "icd10": "J45.901",
+            "description": "Moderate asthma exacerbation"
+          }
+        ],
+        "follow_up": {
+          "reason": "Recheck and assess response to treatment",
+          "interval_days": 2
+        },
+        "medications": [
+          {
+            "dose": "2.5 mg",
+            "name": "Albuterol",
+            "route": "nebulized",
+            "frequency": null
+          },
+          {
+            "dose": "0.5 mg",
+            "name": "Ipratropium",
+            "route": "nebulized",
+            "frequency": null
+          },
+          {
+            "dose": "20 mg",
+            "name": "Prednisolone",
+            "route": "PO",
+            "frequency": "once daily"
+          },
+          {
+            "dose": null,
+            "name": "Albuterol HFA",
+            "route": "inhaled",
+            "frequency": "every 4 hours"
+          },
+          {
+            "dose": "88 mcg",
+            "name": "Fluticasone",
+            "route": "inhaled",
+            "frequency": "twice daily"
+          }
+        ],
+        "chief_complaint": "Wheezing and cough for one night, partially responsive to albuterol"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.5756313131313132,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.125,
+        "medications": {
+          "f1": 0.20000000000000004,
+          "recall": 0.2,
+          "precision": 0.2
+        },
+        "chief_complaint": 0.12878787878787878
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 769,
+        "output": 626,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0044485,
+      "wallTimeMs": 4069,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.614Z",
+      "finishedAt": "2026-05-01T10:37:54.632Z"
+    },
+    {
+      "id": "r54ihgghQkII5_fjJ4L9A",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_033",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Switch to gentle, fragrance-free body wash",
+          "Apply thick fragrance-free moisturizer twice daily, especially within 3 minutes after showers",
+          "Apply triamcinolone 0.1% ointment to affected areas twice daily for up to 2 weeks",
+          "Take cetirizine 10 mg once daily for pruritus"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "L20.9",
+            "description": "Atopic dermatitis"
+          }
+        ],
+        "follow_up": {
+          "reason": "Re-evaluation if not improving or signs of skin infection",
+          "interval_days": 14
+        },
+        "medications": [
+          {
+            "dose": "0.1%",
+            "name": "Triamcinolone",
+            "route": "topical",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "10 mg",
+            "name": "Cetirizine",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Itchy red rash on forearms and back of knees for two weeks"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.888888888888889,
+          "recall": 0.8,
+          "precision": 1
+        },
+        "meanF1": 0.7314814814814815,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 1
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 722,
+        "output": 421,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033765,
+      "wallTimeMs": 3099,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.618Z",
+      "finishedAt": "2026-05-01T10:37:54.629Z"
+    },
+    {
+      "id": "L88FWYjfJn2ByCYvFNUwY",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_034",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Continue benzoyl peroxide 5% wash daily in shower",
+          "Start adapalene 0.1% gel pea-sized amount applied to entire face once nightly",
+          "Start doxycycline 100 mg once daily for 12 weeks",
+          "Use sunscreen daily for photosensitivity protection",
+          "Take doxycycline with full glass of water and do not lie down for 30 minutes after"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "L70.0",
+            "description": "Moderate inflammatory acne"
+          }
+        ],
+        "follow_up": {
+          "reason": "Assess response to treatment; consider tapering doxycycline if good response",
+          "interval_days": 84
+        },
+        "medications": [
+          {
+            "dose": "5%",
+            "name": "Benzoyl peroxide",
+            "route": "topical",
+            "frequency": "daily"
+          },
+          {
+            "dose": "0.1%",
+            "name": "Adapalene",
+            "route": "topical",
+            "frequency": "once nightly"
+          },
+          {
+            "dose": "100 mg",
+            "name": "Doxycycline",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Acne on forehead and jawline for two years"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.7585714285714286,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.6466666666666667,
+        "medications": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "chief_complaint": 0.5714285714285714
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 729,
+        "output": 483,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0036935,
+      "wallTimeMs": 3480,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.624Z",
+      "finishedAt": "2026-05-01T10:37:54.634Z"
+    },
+    {
+      "id": "gbBQsK4g3jrekoUacUujI",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_035",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start cephalexin 500 mg PO four times daily for 7 days",
+          "Acetaminophen 650 mg PO every 6 hours as needed for pain and fever",
+          "Elevate right leg when possible",
+          "Mark borders of erythema with pen and monitor for spread",
+          "Return to ER if redness expands beyond marked borders, fever worsens, vomiting develops, or streaking appears"
+        ],
+        "vitals": {
+          "bp": "130/82",
+          "hr": 96,
+          "spo2": 98,
+          "temp_f": 100.8
+        },
+        "diagnoses": [
+          {
+            "icd10": "L03.90",
+            "description": "Cellulitis of right lower leg"
+          }
+        ],
+        "follow_up": {
+          "reason": "Cellulitis recheck",
+          "interval_days": 3
+        },
+        "medications": [
+          {
+            "dose": "500 mg",
+            "name": "Cephalexin",
+            "route": "PO",
+            "frequency": "four times daily"
+          },
+          {
+            "dose": "650 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Right calf cellulitis with erythema, warmth, and swelling for 2 days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8000000000000002,
+          "recall": 0.8,
+          "precision": 0.8
+        },
+        "meanF1": 0.9101010101010102,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6606060606060606
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Cellulitis of right lower leg",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 738,
+        "output": 386,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032175000000000003,
+      "wallTimeMs": 3805,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.625Z",
+      "finishedAt": "2026-05-01T10:37:54.638Z"
+    },
+    {
+      "id": "f4u-6SPdEZEoouTesbDQh",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_036",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start nitrofurantoin 100 mg PO twice daily for 5 days",
+          "Start phenazopyridine 200 mg PO three times daily for up to 2 days",
+          "Send urine culture",
+          "Increase fluid intake",
+          "Contact if flank pain, fever >101°F, or no improvement in 48 hours"
+        ],
+        "vitals": {
+          "bp": "110/70",
+          "hr": 88,
+          "spo2": null,
+          "temp_f": 99.4
+        },
+        "diagnoses": [
+          {
+            "icd10": "N39.0",
+            "description": "Uncomplicated urinary tract infection"
+          }
+        ],
+        "follow_up": {
+          "reason": null,
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "100 mg",
+            "name": "Nitrofurantoin",
+            "route": "PO",
+            "frequency": "twice daily"
+          },
+          {
+            "dose": "200 mg",
+            "name": "Phenazopyridine",
+            "route": "PO",
+            "frequency": "three times daily"
+          }
+        ],
+        "chief_complaint": "Dysuria and urinary frequency for 2 days"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8000000000000002,
+          "recall": 0.8,
+          "precision": 0.8
+        },
+        "meanF1": 0.8395833333333332,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.7375
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Uncomplicated urinary tract infection",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 710,
+        "output": 414,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033295,
+      "wallTimeMs": 2906,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.632Z",
+      "finishedAt": "2026-05-01T10:37:54.645Z"
+    },
+    {
+      "id": "uaL4Li9gHyUBx4IXu5hKH",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_037",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start ibuprofen 600 mg every 6 hours with food beginning one day before period and continuing for 2-3 days",
+          "Apply heat pad for symptom relief",
+          "Encourage regular exercise",
+          "Discuss combined oral contraceptives if ibuprofen insufficient"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Primary dysmenorrhea"
+          }
+        ],
+        "follow_up": {
+          "reason": "Reassess response to ibuprofen after two cycles",
+          "interval_days": 60
+        },
+        "medications": [
+          {
+            "dose": "600 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          }
+        ],
+        "chief_complaint": "Severe menstrual cramps for two days each cycle since high school"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.888888888888889,
+          "recall": 0.8,
+          "precision": 1
+        },
+        "meanF1": 0.587870878484145,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.22340425531914893,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.41493212669683255
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 678,
+        "output": 343,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0029425000000000002,
+      "wallTimeMs": 2711,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.635Z",
+      "finishedAt": "2026-05-01T10:37:54.646Z"
+    },
+    {
+      "id": "govEQtf-PadK44iPdgs_C",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_038",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Schedule hormonal IUD placement in 2 weeks",
+          "Take ibuprofen 600 mg one hour before IUD insertion appointment for cramping prevention",
+          "Obtain negative pregnancy test the day of insertion",
+          "Continue current oral contraceptive pill until IUD placement"
+        ],
+        "vitals": {
+          "bp": "116/72",
+          "hr": 68,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [],
+        "follow_up": {
+          "reason": "Hormonal IUD placement procedure",
+          "interval_days": 14
+        },
+        "medications": [
+          {
+            "dose": "600 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "one time"
+          }
+        ],
+        "chief_complaint": "Contraception counseling and hormonal IUD placement planning"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "meanF1": 0.5515625000000001,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.859375,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.44999999999999996
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 709,
+        "output": 313,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0028235,
+      "wallTimeMs": 3213,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.635Z",
+      "finishedAt": "2026-05-01T10:37:54.641Z"
+    },
+    {
+      "id": "_j5vv62FPC_SlbLBCd_ar",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_039",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start Sumatriptan 50 mg PO at first sign of migraine; may repeat in 2 hours if needed, max 100 mg in 24 hours.",
+          "Educate on migraine triggers: sleep, food, stress, dehydration.",
+          "Counsel to avoid Sumatriptan if develops chest pain or new neurological symptoms.",
+          "If migraines increase to more than 4 per month, initiate daily preventive therapy."
+        ],
+        "vitals": {
+          "bp": "124/78",
+          "hr": 76,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "G43.109",
+            "description": "Migraine with aura"
+          }
+        ],
+        "follow_up": {
+          "reason": "Migraine management follow-up",
+          "interval_days": 56
+        },
+        "medications": [
+          {
+            "dose": "50 mg",
+            "name": "Sumatriptan",
+            "route": "PO",
+            "frequency": "at the first sign of migraine, may repeat in 2 hours if needed, max 100 mg in 24 hours"
+          }
+        ],
+        "chief_complaint": "Migraines occurring twice monthly with photophobia and nausea"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8571428571428571,
+          "recall": 1,
+          "precision": 0.75
+        },
+        "meanF1": 0.847653200624512,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.8035714285714286,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.42520491803278687
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Migraine with aura",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 704,
+        "output": 419,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0033485000000000003,
+      "wallTimeMs": 3209,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.640Z",
+      "finishedAt": "2026-05-01T10:37:54.653Z"
+    },
+    {
+      "id": "hVEvGxzAOTsSeTc_55uTh",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_040",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Perform Epley maneuver in office",
+          "Sleep with head slightly elevated for 48 hours",
+          "Avoid sleeping on right side",
+          "Use meclizine sparingly for nausea; encourage movement to aid recovery"
+        ],
+        "vitals": {
+          "bp": "134/84",
+          "hr": 78,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "H81.11",
+            "description": "Benign paroxysmal positional vertigo, right ear"
+          }
+        ],
+        "follow_up": {
+          "reason": "Re-evaluation of vertigo; return if not better or if new symptoms develop",
+          "interval_days": 14
+        },
+        "medications": [
+          {
+            "dose": "25 mg",
+            "name": "Meclizine",
+            "route": "PO",
+            "frequency": "every 6 hours as needed"
+          }
+        ],
+        "chief_complaint": "Dizziness for three days with positional vertigo"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.6666666666666665,
+          "recall": 0.6,
+          "precision": 0.75
+        },
+        "meanF1": 0.7597809076682317,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.22535211267605632,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6666666666666667
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 765,
+        "output": 373,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0031795,
+      "wallTimeMs": 2897,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.641Z",
+      "finishedAt": "2026-05-01T10:37:54.650Z"
+    },
+    {
+      "id": "sFDpPgc6w4_PxarnLD1Dr",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_041",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Stress reduction strategies",
+          "Optimize posture and ergonomics",
+          "Regular exercise",
+          "Maintain hydration",
+          "Improve sleep quality",
+          "Soft diet for jaw clenching for a few days",
+          "Apply warm compresses to jaw",
+          "Consider night guard for bruxism",
+          "Consider preventive amitriptyline if headaches persist daily despite lifestyle changes"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "G44.209",
+            "description": "Chronic tension-type headache"
+          }
+        ],
+        "follow_up": {
+          "reason": "Headache symptom update",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "440 mg",
+            "name": "Naproxen",
+            "route": "PO",
+            "frequency": "as needed up to twice a day, max 10 days a month"
+          }
+        ],
+        "chief_complaint": "Chronic tension-type headaches for several weeks, band-like across forehead, almost daily"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.375,
+          "recall": 0.42857142857142855,
+          "precision": 0.3333333333333333
+        },
+        "meanF1": 0.7268364592213697,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.7173913043478262,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.2686274509803922
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 717,
+        "output": 396,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0032465,
+      "wallTimeMs": 3071,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.645Z",
+      "finishedAt": "2026-05-01T10:37:54.656Z"
+    },
+    {
+      "id": "FrC2QplDIFig_Cn4fjtwv",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_042",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Order lipid panel, fasting glucose, A1c, comprehensive metabolic panel, CBC, and TSH",
+          "Schedule screening mammogram",
+          "Schedule first colonoscopy",
+          "Perform Pap smear",
+          "Administer tetanus booster",
+          "Counsel on continued regular exercise, stable weight maintenance, smoking avoidance, and moderate alcohol consumption under one drink per day",
+          "Call patient with laboratory results"
+        ],
+        "vitals": {
+          "bp": "122/78",
+          "hr": 70,
+          "spo2": 99,
+          "temp_f": 98.4
+        },
+        "diagnoses": [],
+        "follow_up": {
+          "reason": "Annual physical",
+          "interval_days": 365
+        },
+        "medications": [],
+        "chief_complaint": "Annual physical examination"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.7692307692307692,
+          "recall": 0.8333333333333334,
+          "precision": 0.7142857142857143
+        },
+        "meanF1": 0.7411680911680912,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.6777777777777778
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 704,
+        "output": 292,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0027135,
+      "wallTimeMs": 2489,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.650Z",
+      "finishedAt": "2026-05-01T10:37:54.663Z"
+    },
+    {
+      "id": "fgRNzWYqZzajfuY3FhEo7",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_043",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start varenicline with titration schedule (0.5 mg daily × 3 days, 0.5 mg BID × 4 days, 1 mg BID × 8 weeks)",
+          "Enroll in quit-line counseling program",
+          "Patient to set a quit date within the next 2 weeks",
+          "Counsel on taking varenicline with food and full glass of water to minimize nausea",
+          "Counsel on identifying and avoiding smoking triggers and planning substitutes (gum, walking, deep breathing)",
+          "Monitor for unusual mood changes during treatment"
+        ],
+        "vitals": {
+          "bp": "130/82",
+          "hr": 80,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Tobacco use disorder, cigarettes, severe"
+          }
+        ],
+        "follow_up": {
+          "reason": "Smoking cessation follow-up; sooner if side effects occur",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "0.5 mg once daily (days 1–3), then 0.5 mg twice daily (days 4–7), then 1 mg twice daily (day 8 onward)",
+            "name": "Varenicline",
+            "route": "PO",
+            "frequency": "Variable dosing per titration schedule"
+          }
+        ],
+        "chief_complaint": "Tobacco use disorder, patient desires smoking cessation"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.5454545454545454,
+          "recall": 0.6,
+          "precision": 0.5
+        },
+        "meanF1": 0.6065375982042649,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.7363636363636363,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.3574074074074074
+      },
+      "hallucinations": [
+        {
+          "path": "medications[0].dose",
+          "value": "0.5 mg once daily (days 1–3), then 0.5 mg twice daily (days 4–7), then 1 mg twice daily (day 8 onward)",
+          "reason": "dose not in transcript"
+        },
+        {
+          "path": "diagnoses[0].description",
+          "value": "Tobacco use disorder, cigarettes, severe",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 741,
+        "output": 459,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0035855,
+      "wallTimeMs": 3836,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.654Z",
+      "finishedAt": "2026-05-01T10:37:54.672Z"
+    },
+    {
+      "id": "Za-v7D0Htd34-g9AObdrD",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_044",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start semaglutide 0.25 mg subcutaneously once weekly for 4 weeks, then titrate dose up",
+          "Implement calorie-reduced, high-protein eating pattern",
+          "Exercise 150 minutes of moderate activity per week",
+          "Maintain food and activity logs",
+          "Refer to dietitian",
+          "Repeat A1c and metabolic panel in 3 months"
+        ],
+        "vitals": {
+          "bp": "132/84",
+          "hr": 78,
+          "spo2": 98,
+          "temp_f": 98.4
+        },
+        "diagnoses": [
+          {
+            "icd10": "E66.9",
+            "description": "Obesity"
+          },
+          {
+            "icd10": "R73.03",
+            "description": "Prediabetes"
+          }
+        ],
+        "follow_up": {
+          "reason": "Semaglutide tolerability assessment and dose increase",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "0.25 mg",
+            "name": "Semaglutide",
+            "route": "subcutaneous",
+            "frequency": "once weekly"
+          }
+        ],
+        "chief_complaint": "Weight gain of 10 pounds over 18 months with BMI 33"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.7692307692307692,
+          "recall": 0.7142857142857143,
+          "precision": 0.8333333333333334
+        },
+        "meanF1": 0.8041146114952996,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 0.7358490566037736,
+        "medications": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1
+        },
+        "chief_complaint": 0.3196078431372549
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Obesity",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 762,
+        "output": 425,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0034365000000000003,
+      "wallTimeMs": 2989,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.657Z",
+      "finishedAt": "2026-05-01T10:37:54.661Z"
+    },
+    {
+      "id": "RLdhruBMAgFBGvQ-Nsp2D",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_045",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Increase levothyroxine to 88 mcg once daily on empty stomach, 30-60 minutes before food, coffee, or other medications",
+          "Recheck TSH in 6-8 weeks",
+          "Patient instructed to call if develops palpitations, jitteriness, or trouble sleeping"
+        ],
+        "vitals": {
+          "bp": "118/74",
+          "hr": 64,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "icd10": "E03.9",
+            "description": "Hypothyroidism"
+          }
+        ],
+        "follow_up": {
+          "reason": "TSH recheck",
+          "interval_days": 56
+        },
+        "medications": [
+          {
+            "dose": "88 mcg",
+            "name": "Levothyroxine",
+            "route": "PO",
+            "frequency": "once daily"
+          }
+        ],
+        "chief_complaint": "Hypothyroidism follow-up for elevated TSH"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8571428571428571,
+          "recall": 0.75,
+          "precision": 1
+        },
+        "meanF1": 0.7616071428571428,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 1
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.7124999999999999
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 706,
+        "output": 353,
+        "cache_read": 5495,
+        "cache_write": 0
+      },
+      "costUsd": 0.0030205,
+      "wallTimeMs": 2680,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.424Z",
+      "finishedAt": "2026-05-01T10:37:54.441Z"
+    },
+    {
+      "id": "-j9SK2Ejoj3bLXYK9STb3",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_046",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start vitamin D3 50,000 IU once weekly for 8 weeks with meals containing fat",
+          "After 8 weeks, reduce to vitamin D3 2000 IU daily maintenance dose",
+          "Increase sun exposure to 15-20 minutes of midday sunlight several times per week",
+          "Consider fortified foods for additional vitamin D",
+          "Recheck vitamin D level in 3 months"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Vitamin D deficiency"
+          }
+        ],
+        "follow_up": {
+          "reason": "Vitamin D level recheck",
+          "interval_days": 90
+        },
+        "medications": [
+          {
+            "dose": "50,000 IU",
+            "name": "Vitamin D3",
+            "route": "PO",
+            "frequency": "once weekly for 8 weeks, then 2000 IU daily"
+          }
+        ],
+        "chief_complaint": "Vitamin D deficiency"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.9090909090909091,
+          "recall": 0.8333333333333334,
+          "precision": 1
+        },
+        "meanF1": 0.9003074220465525,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.8260869565217391,
+        "medications": {
+          "f1": 0.6666666666666666,
+          "recall": 0.5,
+          "precision": 1
+        },
+        "chief_complaint": 1
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Vitamin D deficiency",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 652,
+        "output": 371,
+        "cache_read": 0,
+        "cache_write": 5495
+      },
+      "costUsd": 0.00937575,
+      "wallTimeMs": 2882,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.424Z",
+      "finishedAt": "2026-05-01T10:37:54.439Z"
+    },
+    {
+      "id": "ZPkqGGT_tIHm7S6F3xyOf",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_047",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Start indomethacin 50 mg three times daily with food until flare resolves (5–7 days)",
+          "Avoid aspirin during acute flare",
+          "Ice joint, elevate foot, rest",
+          "Start allopurinol 100 mg once daily after flare settles and titrate up to target serum uric acid <6 mg/dL",
+          "Dietary modification: limit red meat, shellfish, alcohol",
+          "Increase hydration"
+        ],
+        "vitals": {
+          "bp": "142/88",
+          "hr": 92,
+          "spo2": null,
+          "temp_f": 99.6
+        },
+        "diagnoses": [
+          {
+            "icd10": "M10.171",
+            "description": "Acute gout flare, left first metatarsophalangeal joint"
+          }
+        ],
+        "follow_up": {
+          "reason": "Flare resolution and uric acid management assessment",
+          "interval_days": 28
+        },
+        "medications": [
+          {
+            "dose": "50 mg",
+            "name": "Indomethacin",
+            "route": "PO",
+            "frequency": "three times a day"
+          },
+          {
+            "dose": "100 mg",
+            "name": "Allopurinol",
+            "route": "PO",
+            "frequency": "once a day"
+          }
+        ],
+        "chief_complaint": "Left foot pain with swelling and erythema of the first metatarsophalangeal joint"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.9090909090909091,
+          "recall": 1,
+          "precision": 0.8333333333333334
+        },
+        "meanF1": 0.7339816433566434,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 0.6442307692307692,
+        "medications": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "precision": 0.5
+        },
+        "chief_complaint": 0.35056818181818183
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Acute gout flare, left first metatarsophalangeal joint",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 778,
+        "output": 474,
+        "cache_read": 0,
+        "cache_write": 5495
+      },
+      "costUsd": 0.01001675,
+      "wallTimeMs": 4490,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.424Z",
+      "finishedAt": "2026-05-01T10:37:54.448Z"
+    },
+    {
+      "id": "QnK0goxtMMv3gVXSBy_dg",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_048",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Irrigate and clean laceration",
+          "Close with 4-0 nylon simple interrupted sutures",
+          "Keep wound clean and dry for 24 hours",
+          "Apply bacitracin ointment twice daily after 24 hours",
+          "Avoid soaking (no dishes, baths, swimming) until suture removal",
+          "Return for suture removal in 10 days",
+          "Call immediately if signs of infection develop (redness, warmth, pus, streaking, fever)"
+        ],
+        "vitals": {
+          "bp": "124/78",
+          "hr": 86,
+          "spo2": 99,
+          "temp_f": 98.6
+        },
+        "diagnoses": [
+          {
+            "description": "Laceration of left index finger, volar aspect"
+          }
+        ],
+        "follow_up": {
+          "reason": "Suture removal",
+          "interval_days": 10
+        },
+        "medications": [
+          {
+            "dose": null,
+            "name": "Bacitracin",
+            "route": "topical",
+            "frequency": "twice daily"
+          }
+        ],
+        "chief_complaint": "Laceration of left index finger from knife slip, sustained 1 hour ago"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8333333333333333,
+          "recall": 1,
+          "precision": 0.7142857142857143
+        },
+        "meanF1": 0.7209322325421397,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.4922600619195046
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Laceration of left index finger, volar aspect",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 742,
+        "output": 396,
+        "cache_read": 0,
+        "cache_write": 5495
+      },
+      "costUsd": 0.00959075,
+      "wallTimeMs": 3119,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.424Z",
+      "finishedAt": "2026-05-01T10:37:54.435Z"
+    },
+    {
+      "id": "W30ah43r4iqYv2ZoTZWf3",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_049",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Clean wound with mild soap and water",
+          "Leave intact blisters undisturbed",
+          "Debride loose skin from unroofed blister",
+          "Apply non-adherent dressing",
+          "Apply silver sulfadiazine 1% cream twice daily",
+          "Change dressing daily",
+          "Monitor for signs of infection (increased pain, spreading redness, drainage, fever)",
+          "Educate on analgesia: alternate ibuprofen 600 mg and acetaminophen 500 mg every 6 hours with food"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Partial-thickness second-degree burn of forearm"
+          }
+        ],
+        "follow_up": {
+          "reason": "Wound check",
+          "interval_days": 3
+        },
+        "medications": [
+          {
+            "dose": "600 mg",
+            "name": "Ibuprofen",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          },
+          {
+            "dose": "500 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          },
+          {
+            "dose": "1%",
+            "name": "Silver sulfadiazine",
+            "route": "topical",
+            "frequency": "twice daily"
+          }
+        ],
+        "chief_complaint": "Partial-thickness burn to forearm from boiling water exposure yesterday"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8571428571428571,
+          "recall": 1,
+          "precision": 0.75
+        },
+        "meanF1": 0.7805555555555556,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "chief_complaint": 0.4928571428571429
+      },
+      "hallucinations": [],
+      "tokens": {
+        "input": 746,
+        "output": 497,
+        "cache_read": 0,
+        "cache_write": 5495
+      },
+      "costUsd": 0.01009975,
+      "wallTimeMs": 3237,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.424Z",
+      "finishedAt": "2026-05-01T10:37:54.455Z"
+    },
+    {
+      "id": "dRcdZ-bcSehxCIuUb9_5d",
+      "runId": "ANqSAx5_6sgEzG_UqoOnC",
+      "transcriptId": "case_050",
+      "status": "completed",
+      "prediction": {
+        "plan": [
+          "Irrigate left knee with saline and scrub to remove debris",
+          "Apply petrolatum ointment and non-stick dressing",
+          "Wash gently with soap and water once daily at home",
+          "Reapply petrolatum ointment and fresh non-stick dressing daily",
+          "Keep covered for first week",
+          "Educate on warning signs: increasing redness, warmth, pus, or fever"
+        ],
+        "vitals": {
+          "bp": null,
+          "hr": null,
+          "spo2": null,
+          "temp_f": null
+        },
+        "diagnoses": [
+          {
+            "description": "Abrasion of left knee"
+          }
+        ],
+        "follow_up": {
+          "reason": null,
+          "interval_days": null
+        },
+        "medications": [
+          {
+            "dose": "500 mg",
+            "name": "Acetaminophen",
+            "route": "PO",
+            "frequency": "every 6 hours"
+          }
+        ],
+        "chief_complaint": "Left knee abrasion from bike fall this morning"
+      },
+      "schemaValid": true,
+      "attempts": 1,
+      "scores": {
+        "plan": {
+          "f1": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "precision": 0.8333333333333334
+        },
+        "meanF1": 0.7701000690131125,
+        "vitals": 1,
+        "diagnoses": {
+          "f1": 1,
+          "recall": 1,
+          "precision": 1,
+          "icd10_bonus": 0
+        },
+        "follow_up": 1,
+        "medications": {
+          "f1": 0,
+          "recall": 0,
+          "precision": 0
+        },
+        "chief_complaint": 0.7872670807453417
+      },
+      "hallucinations": [
+        {
+          "path": "diagnoses[0].description",
+          "value": "Abrasion of left knee",
+          "reason": "diagnosis not supported by transcript"
+        }
+      ],
+      "tokens": {
+        "input": 746,
+        "output": 361,
+        "cache_read": 0,
+        "cache_write": 5495
+      },
+      "costUsd": 0.00941975,
+      "wallTimeMs": 2869,
+      "error": null,
+      "startedAt": "2026-05-01T10:37:54.449Z",
+      "finishedAt": "2026-05-01T10:37:54.464Z"
+    }
+  ]
+}

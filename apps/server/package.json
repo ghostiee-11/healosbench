@@ -7,15 +7,23 @@
     "check-types": "tsc -b",
     "compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts --outfile server",
     "dev": "bun run --hot src/index.ts",
-    "start": "bun run dist/index.mjs"
+    "start": "bun run dist/index.mjs",
+    "eval": "bun run src/cli/eval.ts",
+    "test": "bun test"
   },
   "dependencies": {
-    "@test-evals/auth": "workspace:*",
+    "@anthropic-ai/sdk": "^0.65.0",
     "@test-evals/db": "workspace:*",
     "@test-evals/env": "workspace:*",
-    "better-auth": "catalog:",
+    "@test-evals/llm": "workspace:*",
+    "@test-evals/shared": "workspace:*",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
     "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
+    "fast-fuzzy": "^1.12.0",
     "hono": "^4.8.2",
+    "nanoid": "^5.0.7",
     "zod": "catalog:"
   },
   "devDependencies": {

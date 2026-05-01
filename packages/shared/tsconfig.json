@@ -1,0 +1,9 @@
+{
+  "extends": "@test-evals/config/tsconfig.base.json",
+  "compilerOptions": {
+    "declaration": true,
+    "outDir": "dist",
+    "composite": true
+  },
+  "include": ["src/**/*"]
+}
